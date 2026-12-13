@@ -19,6 +19,9 @@ env/
 *.sqlite
 *.sqlite3
 
+# datasets
+datasets/
+
 # Uploaded / processed videos
 backend/uploads/*
 backend/processed/*
